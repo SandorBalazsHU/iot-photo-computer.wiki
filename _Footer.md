@@ -1,1 +1,1 @@
-Linkek
+Mintaképek
