@@ -1,0 +1,1 @@
+Az eszköz használatának ismertetése.
